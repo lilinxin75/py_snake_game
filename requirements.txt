@@ -1,0 +1,4 @@
+# Runtime dependencies for Snake Game
+
+# Windows compatibility for curses
+windows-curses; sys_platform == 'win32'
